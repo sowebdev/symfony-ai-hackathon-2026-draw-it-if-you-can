@@ -14,7 +14,7 @@ Built with Symfony AI for the Symfony AI hackathon (November 2026). The game spe
 
 **Tested on real kids, my own :)**
 
-[![The AI draws an octopus](docs/demo.gif)](https://youtu.be/4kVitDFcPlc)
+[![The AI draws an octopus](docs/demo.gif)](https://youtu.be/4kVitDFcPIc)
 
 Click the animation to watch the 90-second video on YouTube.
 
